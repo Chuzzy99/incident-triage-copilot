@@ -185,7 +185,3 @@ SIEMTriage/
 - **Entra SSO** — `apps/web/src/lib/auth.ts` returns a dev user from a cookie. Replace with NextAuth + the Azure AD provider for production. Every UI/API surface reads through `getCurrentUser()`, so it's literally one file.
 - **Investigation Agent** — the second-phase agent (broader tools, runs after an analyst clicks "Proceed deep dive") isn't implemented yet. The decision panel already calls `getTriageQueue().add("deep_dive", ...)` so the wiring is there.
 - **Production deployment** — no infra-as-code yet. The intended target is Azure Container Apps for both worker and web, Azure Database for PostgreSQL, Azure Cache for Redis, managed identity for auth.
-
-## License
-
-MIT
